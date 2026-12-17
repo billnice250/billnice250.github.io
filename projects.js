@@ -10,6 +10,22 @@ window.TYPEWRITER_PHRASES = [
 
 window.PROJECTS = [
   {
+    icon: '🔍',
+    title: 'X509 Lens',
+    description: 'A desktop viewer for certificates, CSRs, and certificate chains. Inspect files offline and check revocation online when you choose.',
+    tags: ['macOS', 'Windows', 'Linux', 'PKI'],
+    linkText: 'View on GitHub',
+    url: 'https://github.com/billnice250/x509Lens'
+  },
+  {
+    icon: '📱',
+    title: 'DployGo',
+    description: 'An unofficial mobile app for managing Dokploy. Monitor deployments, read logs, and open server or container terminals from your phone.',
+    tags: ['iPhone', 'iPad', 'Android beta', 'Dokploy'],
+    linkText: 'View on App Store',
+    url: 'https://apps.apple.com/it/app/dploygo/id6801928810'
+  },
+  {
     icon: '📱',
     title: 'MoneyTone',
     description: 'A personal finance app available on the App Stores to help you manage and track your money with ease.',
@@ -32,14 +48,6 @@ window.PROJECTS = [
     tags: ['.NET', 'C#', 'SignalR', 'EF Core'],
     linkText: 'View on NuGet',
     url: 'https://www.nuget.org/packages/SignalR.Backplane.EFCore'
-  },
-  {
-    icon: '🕐',
-    title: 'advanced_timer',
-    description: 'A Go package that provides an advanced timer with extended controls and functionality beyond the standard library.',
-    tags: ['Go', 'pkg.go.dev', 'Open Source'],
-    linkText: 'View on pkg.go.dev',
-    url: 'https://pkg.go.dev/github.com/billnice250/advanced_timer'
   },
   {
     icon: '🔄',
