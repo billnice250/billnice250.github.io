@@ -263,6 +263,12 @@ section {
   border: 1px solid var(--border);
   color: var(--muted);
 }
+.card-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem 1rem;
+}
+
 .card-link {
   display: inline-flex;
   align-items: center;

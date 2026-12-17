@@ -14,16 +14,22 @@ window.PROJECTS = [
     title: 'X509 Lens',
     description: 'A desktop viewer for certificates, CSRs, and certificate chains. Inspect files offline and check revocation online when you choose.',
     tags: ['macOS', 'Windows', 'Linux', 'PKI'],
-    linkText: 'View on GitHub',
-    url: 'https://github.com/billnice250/x509Lens'
+    links: [
+      { label: 'GitHub', url: 'https://github.com/billnice250/x509Lens' },
+      { label: 'Mac App Store', url: 'https://apps.apple.com/us/app/x509-lens/id6825960684?mt=12' },
+      { label: 'Microsoft Store', url: 'https://apps.microsoft.com/detail/9nc4v7n2p380' },
+      { label: 'Linux downloads', url: 'https://github.com/billnice250/x509Lens/releases/latest' }
+    ]
   },
   {
     icon: '📱',
     title: 'DployGo',
     description: 'An unofficial mobile app for managing Dokploy. Monitor deployments, read logs, and open server or container terminals from your phone.',
     tags: ['iPhone', 'iPad', 'Android beta', 'Dokploy'],
-    linkText: 'View on App Store',
-    url: 'https://apps.apple.com/it/app/dploygo/id6801928810'
+    links: [
+      { label: 'GitHub', url: 'https://github.com/billnice250/dokploy_mobile' },
+      { label: 'App Store', url: 'https://apps.apple.com/it/app/dploygo/id6801928810' }
+    ]
   },
   {
     icon: '📱',

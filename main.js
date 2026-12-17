@@ -62,19 +62,27 @@ function renderProjectCard(project) {
     tags.appendChild(tag);
   });
 
-  const link = document.createElement('a');
-  link.className = 'card-link';
-  link.href = project.url || '#';
-  link.target = '_blank';
-  link.rel = 'noopener';
-  link.textContent = project.linkText || 'Open Link';
-  link.appendChild(createExternalLinkIcon());
+  const actions = document.createElement('div');
+  actions.className = 'card-links';
+  const links = Array.isArray(project.links)
+    ? project.links
+    : [{ label: project.linkText || 'Open Link', url: project.url || '#' }];
+  links.forEach(({ label, url }) => {
+    const link = document.createElement('a');
+    link.className = 'card-link';
+    link.href = url;
+    link.target = '_blank';
+    link.rel = 'noopener';
+    link.textContent = label;
+    link.appendChild(createExternalLinkIcon());
+    actions.appendChild(link);
+  });
 
   card.appendChild(icon);
   card.appendChild(title);
   card.appendChild(desc);
   card.appendChild(tags);
-  card.appendChild(link);
+  card.appendChild(actions);
   return card;
 }
 
